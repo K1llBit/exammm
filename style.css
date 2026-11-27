@@ -1,0 +1,28 @@
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+.card img {
+    width: 100%;
+    max-width: 200px;
+}
+
+@media (max-width: 1199px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
